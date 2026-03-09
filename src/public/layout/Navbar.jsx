@@ -3,6 +3,7 @@ import NavLinks from './NavLinks';
 import logoMain from '../../assets/tech-elevate-logo.png'; 
 import pioneerBadge from '../../assets/pioneer.png';
 import ActionButton from '../components/ActionButton';
+import EnrollIcon from '../../assets/icons/enroll.png';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -57,11 +58,7 @@ const Navbar = () => {
                         Browse <span className="hidden min-[380px]:inline">Course</span>
                     </>
                     }
-                    icon={
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18c-2.305 0-4.408.867-6 2.292m0-14.25v14.25" />
-                    </svg>
-                    }
+                    icon={<img src={EnrollIcon} alt="Enroll" className="w-full h-full object-contain" />}
                     variant="primary"
                     className="!px-2 !py-2 !text-[10px] xs:!text-xs !gap-1.5"
                     onClick={() => console.log("Mobile Course Browse")}
@@ -78,11 +75,7 @@ const Navbar = () => {
             <div className="hidden lg:block">
                 <ActionButton 
                     label="Browse Course" 
-                    icon={
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18c-2.305 0-4.408.867-6 2.292m0-14.25v14.25" />
-                    </svg>
-                    }
+                    icon={<img src={EnrollIcon} alt="Enroll" className="w-full h-full object-contain" />}
                     variant="primary"
                     onClick={() => console.log("Opening Course Directory...")}
                 />

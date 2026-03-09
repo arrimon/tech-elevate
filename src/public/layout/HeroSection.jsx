@@ -1,6 +1,8 @@
 import React from 'react';
 import { ShoppingCart, Calendar } from 'lucide-react';
 import heroBanner from '../../assets/hero-banner.png';
+import EnrollIcon from "../../assets/icons/enroll.png";
+import FreeSeminar from "../../assets/icons/calender.png";
 // Import your component
 import SectionHeader from '../components/SectionHeader';
 import ActionButton from '../components/ActionButton';
@@ -40,15 +42,16 @@ const HeroSection = () => {
           <div className="flex flex-wrap justify-center lg:justify-start gap-3 md:gap-4">
             <ActionButton 
                 label="Enroll Now" 
-                icon={<ShoppingCart />} 
+                icon={<img src={EnrollIcon} alt="Enroll" className="w-full h-full object-contain" />} 
                 variant="primary" 
                 onClick={() => console.log("Navigate to Enrollment")} 
             />
 
             <ActionButton 
                 label="Free Seminars" 
-                icon={<Calendar />} 
-                variant="outline" 
+                icon={<img src={FreeSeminar} alt="Free Seminar" className="w-full h-full object-contain" />} 
+                variant="primary" 
+                // variant="outline" 
                 onClick={() => console.log("Open Seminar Modal")} 
             />
           </div>
