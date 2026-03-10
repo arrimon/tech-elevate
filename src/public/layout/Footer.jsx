@@ -146,7 +146,7 @@ const Footer = () => {
   const footerData = {
     office: {
       title: "Corporate Office",
-      address: "Evergreen Plaza, Shsheed Tajuddin Ahmed Avenue, Dhaka 1208",
+      address: "Evergreen Plaza, Shaheed Tajuddin Ahmed Avenue, Dhaka 1208",
     },
     license: "XXXXXXXXXXXXXXXXXXXX",
     socials: [

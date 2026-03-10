@@ -50,7 +50,7 @@ const SectionHeader = ({
 
       {/* Subtitle remains unchanged */}
       {subtitle && (
-        <p className="mt-4 md:mt-6 text-gray-600 text-xs sm:text-sm md:text-base lg:text-lg max-w-[90%] md:max-w-2xl leading-relaxed">
+        <p className="mt-4 md:mt-6 text-gray-600 text-xs sm:text-sm md:text-base lg:text-lg max-w-[90%] md:max-w-6xl leading-relaxed">
           {subtitle}
         </p>
       )}
