@@ -1,4 +1,5 @@
 import React from 'react';
+import SectionHeader from '../components/SectionHeader';
 import { webinarData } from '../data/webinarData';
 import ActionButton from '../components/ActionButton'; // Using your custom component
 
@@ -23,10 +24,16 @@ const WebinarSection = () => {
           
           {/* Text Content Area - Responsive Typography */}
           <div className="w-full md:w-1/2 z-10 text-center md:text-left order-2 md:order-1">
-            <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold leading-tight mb-4 md:mb-6">
-              <span className="text-gray-800">{title}</span> <br className="hidden lg:block" />
-              <span className="text-[#006f64]">{highlight}</span>
-            </h2>
+            <SectionHeader 
+              title={
+                <>
+                  <span className="text-gray-800">{title}</span> <br className="hidden lg:block" />
+                  <span className="text-[#006f64] text-3xl md:text-6xl">{highlight}</span>
+                </>
+              }
+              align="left"
+              className="md:!items-start !mb-2" // Overriding default centering and spacing
+            />
             
             <p className="text-gray-600 text-sm sm:text-base lg:text-lg leading-relaxed mb-8 md:mb-10 max-w-sm sm:max-w-md mx-auto md:mx-0">
               {description}

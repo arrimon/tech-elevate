@@ -1,9 +1,9 @@
-import Networking from '../../assets/networking.png';
-import WebDev from '../../assets/web-development.png';
-import Graphics from '../../assets/graphics-design.png';
-import Motion from '../../assets/motion-design.png';
-import AI from '../../assets/ai.png';
-import Modelling from '../../assets/3d-modelling.png';
+import Networking from '@/assets/networking.png';
+import WebDev from '@/assets/web-development.png';
+import Graphics from '@/assets/graphics-design.png';
+import Motion from '@/assets/motion-design.png';
+import AI from '@/assets/ai.png';
+import Modelling from '@/assets/3d-modelling.png';
 
 import PartnerCarousel from './PartnerCarousel';
 

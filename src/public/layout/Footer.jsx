@@ -1,10 +1,10 @@
 // import React from "react";
 // // Asset Imports
-// import logoMain from '../../assets/tech-elevate-logo.png';
-// import footerBorder from "../../assets/footer-border.png"; 
-// import fbIcon from "../../assets/fb.png";
-// import youtubeIcon from "../../assets/youtube.png";
-// import linkedinIcon from "../../assets/linkedin.png";
+// import logoMain from '@/assets/tech-elevate-logo.png';
+// import footerBorder from "@/assets/footer-border.png"; 
+// import fbIcon from "@/assets/fb.png";
+// import youtubeIcon from "@/assets/youtube.png";
+// import linkedinIcon from "@/assets/linkedin.png";
 
 // const Footer = () => {
 //   // Configuration object for easy updates
@@ -136,11 +136,11 @@
 // export default Footer;
 import React from "react";
 // Asset Imports
-import logoMain from '../../assets/tech-elevate-logo.png';
-import footerBorder from "../../assets/footer-border.png"; 
-import fbIcon from "../../assets/fb.png";
-import youtubeIcon from "../../assets/youtube.png";
-import linkedinIcon from "../../assets/linkedin.png";
+import logoMain from '@/assets/tech-elevate-logo.png';
+import footerBorder from "@/assets/footer-border.png"; 
+import fbIcon from "@/assets/fb.png";
+import youtubeIcon from "@/assets/youtube.png";
+import linkedinIcon from "@/assets/linkedin.png";
 
 const Footer = () => {
   const footerData = {

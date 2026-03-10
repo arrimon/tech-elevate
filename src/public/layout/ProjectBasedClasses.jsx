@@ -1,4 +1,5 @@
 import React from 'react';
+import SectionHeader from '../components/SectionHeader';
 import { projectData } from '../data/projectData';
 
 const ProjectBasedClasses = () => {
@@ -36,10 +37,20 @@ const ProjectBasedClasses = () => {
 
           {/* Content Side - Responsive Typography */}
           <div className="w-full md:w-1/2 z-10 text-center md:text-left order-1 md:order-2">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-800 mb-4 md:mb-6 leading-tight">
+            <SectionHeader 
+                title={
+                  <>
+                    <span className="text-gray-800">{title}</span> <br className="hidden lg:block" />
+                    <span className="text-[#006f64] text-3xl md:text-6xl">{highlight}</span>
+                  </>
+                }
+                align="left"
+                className="md:!items-start !mb-2" // Overriding default centering and spacing
+              />
+            {/* <h2 className="font-bold text-gray-800 mb-4 md:mb-6 leading-tight">
               {title} <br className="hidden lg:block" />
-              <span className="text-[#006f64]">{highlight}</span>
-            </h2>
+              <span className="text-[#006f64] text-3xl md:text-6xl font-bold">{highlight}</span>
+            </h2> */}
             
             <p className="text-gray-600 text-sm sm:text-base lg:text-lg leading-relaxed max-w-sm sm:max-w-md mx-auto md:mx-0">
               {description}

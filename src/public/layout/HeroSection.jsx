@@ -1,8 +1,8 @@
 import React from 'react';
 import { ShoppingCart, Calendar } from 'lucide-react';
-import heroBanner from '../../assets/hero-banner.png';
-import EnrollIcon from "../../assets/icons/enroll.png";
-import FreeSeminar from "../../assets/icons/calender.png";
+import heroBanner from '@/assets/hero-banner.png';
+import EnrollIcon from "@/assets/icons/enroll.png";
+import FreeSeminar from "@/assets/icons/calender.png";
 // Import your component
 import SectionHeader from '../components/SectionHeader';
 import ActionButton from '../components/ActionButton';
@@ -28,10 +28,12 @@ const HeroSection = () => {
           <SectionHeader 
             title={
               <>
-                {heroData.titleMain} <br className="hidden md:block" />
-                <span style={{ color: brandTeal }}>{heroData.titleAccent}</span>
+                Elevate your <span className='text-3xl md:text-6xl'>Career,</span>
+                <br />
+                Discover your <span className='text-3xl md:text-6xl'>Creativity</span>
               </>
             }
+
             subtitle={heroData.description}
             align="left" // Hero sections usually look better left-aligned on desktop
             variant="teal"

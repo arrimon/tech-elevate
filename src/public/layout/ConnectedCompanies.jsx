@@ -12,8 +12,8 @@ const ConnectedCompanies = () => {
         {/* REPLACED WITH SECTIONHEADER */}
         <SectionHeader 
             title={
-                <span className="text-4xl md:text-6xl font-extrabold">
-                    <span className="text-[#006A4E]">{count}</span> {title}
+                <span className="">
+                    <span className="text-[#006A4E] text-3xl md:text-6xl font-bold">{count}</span> {title}
                 </span>
             }
             subtitle={

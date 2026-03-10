@@ -17,7 +17,12 @@ const PartnerCarousel = ({ categories = [] }) => {
       <div className="max-w-[1440px] mx-auto px-4 lg:px-10">
         
         <SectionHeader 
-            title="Course Categories"
+            title={
+              <>
+                Course <span className='text-3xl md:text-6xl'>Categories</span>
+              </>
+            }
+            // title="Course Categories"
             variant="teal"
             align="center"
             titleColor="text-[#001829]"

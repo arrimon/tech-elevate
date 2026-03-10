@@ -1,4 +1,5 @@
 import React from 'react';
+import SectionHeader from '../components/SectionHeader';
 import ActionButton from '../components/ActionButton';
 import admissionImg from '@/assets/sections/admission.png';
 
@@ -16,10 +17,20 @@ const AdmissionBanner = () => {
           
           {/* Text Content */}
           <div className="z-10 text-center md:text-left md:ml-10 mb-8 md:mb-0">
-            <h2 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight mb-8">
+            {/* <h2 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight mb-8">
                 <span className="text-[#006f64] font-bold">Admission</span> <br />
                 <span className="text-gray-900 text-3xl md:text-5xl font-bold">Going On</span>
-            </h2>
+            </h2> */}
+            <SectionHeader 
+              title={
+                <>
+                  <span className="text-[#006f64] text-3xl md:text-6xl">Admission</span> <br />
+                  <span className="text-gray-800">Going On</span>
+                </>
+              }
+              align="left"
+              className="md:!items-start !mb-2" // Overriding default centering and spacing
+            />
             
             {/* This wrapper ensures the button centers on mobile 
                 but stays left-aligned on medium (md) screens and up.

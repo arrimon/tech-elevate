@@ -10,6 +10,21 @@ const __dirname = path.dirname(__filename);
 
 // https://vite.dev/config/
 export default defineConfig({
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        primary: ["Inter", "sans-serif"],
+      },
+      colors: {
+        textPrimary: "#1F2937",
+        textSecondary: "#6B7280",
+      },
+    },
+  },
   plugins: [
     react(),
     tailwindcss(),

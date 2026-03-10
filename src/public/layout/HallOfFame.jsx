@@ -2,24 +2,24 @@ import React from "react";
 import SectionHeader from "@/public/components/SectionHeader.jsx"; 
 
 // Asset Imports
-import pathaoLogo from "@/assets/pathao.png";
-import waltonLogo from "@/assets/walton.png";
-import uberLogo from "@/assets/uber.png";
-import shebaLogo from "@/assets/sheba.png";
-import ucbLogo from "@/assets/ucb.png";
-import bCouncilLogo from "@/assets/b-council.png";
-import undpLogo from "@/assets/undp.png";
-import meghnaLogo from "@/assets/meghna.png";
-import ekhonLogo from "@/assets/ekhon.png";
-import rupayanLogo from "@/assets/rupayan.png";
-import jamunaLogo from "@/assets/jamuna.png";
-import prothomAloLogo from "@/assets/prothom-alo.png";
-import chorkiLogo from "@/assets/chorki.png";
-import shikhoLogo from "@/assets/shikho.png";
-import eblLogo from "@/assets/eastern.png"; 
-import ibnSinaLogo from "@/assets/ibnsina.png"; 
-import akijLogo from "@/assets/akij.png"; 
-import dblLogo from "@/assets/dbl.png"; 
+import pathaoLogo from "@/assets/companylogo/pathao.png";
+import waltonLogo from "@/assets/companylogo/walton.png";
+import uberLogo from "@/assets/companylogo/uber.png";
+import shebaLogo from "@/assets/companylogo/sheba.png";
+import ucbLogo from "@/assets/companylogo/ucb.png";
+import bCouncilLogo from "@/assets/companylogo/b-council.png";
+import undpLogo from "@/assets/companylogo/undp.png";
+import meghnaLogo from "@/assets/companylogo/meghna.png";
+import ekhonLogo from "@/assets/companylogo/ekhon.png";
+import rupayanLogo from "@/assets/companylogo/rupayan.png";
+import jamunaLogo from "@/assets/companylogo/jamuna.png";
+import prothomAloLogo from "@/assets/companylogo/prothom-alo.png";
+import chorkiLogo from "@/assets/companylogo/chorki.png";
+import shikhoLogo from "@/assets/companylogo/shikho.png";
+import eblLogo from "@/assets/companylogo/eastern.png"; 
+import ibnSinaLogo from "@/assets/companylogo/ibnsina.png"; 
+import akijLogo from "@/assets/companylogo/akij.png"; 
+import dblLogo from "@/assets/companylogo/dbl.png"; 
 
 const clients = [
   { name: "Pathao", logo: pathaoLogo },
@@ -51,8 +51,8 @@ const HallOfFame = () => {
         <div className="mb-12 md:mb-16">
           <SectionHeader 
             title={
-                <span className="text-4xl md:text-5xl font-bold">
-                    <span className="text-[#006A4E]">Hall of</span> Fame
+                <span className="">
+                    <span className="text-[#006A4E] text-3xl md:text-6xl font-bold">Hall of</span> Fame
                 </span>
             }
             subtitle={

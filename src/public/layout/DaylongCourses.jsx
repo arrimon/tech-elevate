@@ -10,7 +10,7 @@ const DaylongSection = () => {
         
         {/* Using your custom SectionHeader component */}
         <SectionHeader 
-          title={<>Join Our <span className="font-extrabold text-black">Daylong Courses</span></>}
+          title={<>Join Our <span className="font-extrabold text-3xl md:text-6xl text-black">Daylong Courses</span></>}
           subtitle="We have designed our courses with the most demanding professional skills. The knowledge, experience, and expertise gained through the program will ensure your desired job in the global market. From the list below you can enroll to any online or offline courses at any time."
           align="center"
           variant="teal" // Matches the #01a79d theme

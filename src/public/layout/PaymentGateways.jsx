@@ -1,5 +1,5 @@
 import React from "react";
-import PayGetyasImg from "@/assets/sections/payment-gateways.png";
+import PayGetyasImg from "@/assets/companylogo/payment-gateways.png";
 
 const PaymentGateways = () => {
   return (

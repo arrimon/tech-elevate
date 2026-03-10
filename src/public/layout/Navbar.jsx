@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import NavLinks from './NavLinks'; 
-import logoMain from '../../assets/tech-elevate-logo.png'; 
-import pioneerBadge from '../../assets/pioneer.png';
+import logoMain from '@/assets/tech-elevate-logo.png'; 
+import pioneerBadge from '@/assets/pioneer.png';
 import ActionButton from '../components/ActionButton';
-import EnrollIcon from '../../assets/icons/enroll.png';
+import EnrollIcon from '@/assets/icons/enroll.png';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);

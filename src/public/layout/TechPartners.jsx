@@ -2,14 +2,14 @@ import React from 'react';
 import SectionHeader from '../components/SectionHeader';
 
 // Static imports for better bundling performance
-import ciscoLogo from '../../assets/partners/cisco-logo.png';
-import dellLogo from '../../assets/partners/dell-logo.png';
-import fortinetLogo from '../../assets/partners/fortinet-logo.png';
-import huaweiLogo from '../../assets/partners/huawei-logo.png';
-import juniperLogo from '../../assets/partners/juniper-logo.png';
-import microsoftLogo from '../../assets/partners/microsoft-logo.png';
-import mikrotikLogo from '../../assets/partners/mikrotik-logo.png';
-import vmwareLogo from '../../assets/partners/vmware-logo.png';
+import ciscoLogo from '@/assets/partners/cisco-logo.png';
+import dellLogo from '@/assets/partners/dell-logo.png';
+import fortinetLogo from '@/assets/partners/fortinet-logo.png';
+import huaweiLogo from '@/assets/partners/huawei-logo.png';
+import juniperLogo from '@/assets/partners/juniper-logo.png';
+import microsoftLogo from '@/assets/partners/microsoft-logo.png';
+import mikrotikLogo from '@/assets/partners/mikrotik-logo.png';
+import vmwareLogo from '@/assets/partners/vmware-logo.png';
 
 const PARTNERS_DATA = [
   { name: 'Microsoft', logo: microsoftLogo },
@@ -29,11 +29,22 @@ const TechPartners = () => {
         
         {/* Reusable Header matching your design system */}
         <SectionHeader 
+          title={
+            <>
+              <span className="text-gray-800">Tech</span>
+              <span className="text-3xl md:text-6xl"> Tech Partners</span>
+            </>
+          }
+          align="center"
+          variant="teal"
+          className="!mb-12 md:!mb-16" // Overriding default centering and spacing
+        />
+        {/* <SectionHeader 
           title="Tech Partners" 
           align="center"
           variant="teal"
           className="!mb-12 md:!mb-16"
-        />
+        /> */}
 
         {/* Responsive Container:
            - Uses flex-wrap and justify-center to match the 5/3 split in the photo

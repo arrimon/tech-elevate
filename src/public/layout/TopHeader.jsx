@@ -1,5 +1,5 @@
 import React from 'react';
-import callIcon from "../../assets/icons/call.png";
+import callIcon from "@/assets/icons/call.png";
 
 const TopHeader = () => {
   return (
