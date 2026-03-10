@@ -68,13 +68,13 @@ const PartnerCarousel = ({ categories = [] }) => {
 
           {/* 2. NAVIGATION ARROWS: Fixed positioning for MD/LG devices */}
           {/* Changed 'left-0' to '-left-2 md:left-2 lg:left-4' to ensure visibility */}
-          <button className="custom-prev-btn absolute left-0 md:left-2 lg:left-4 top-1/2 -translate-y-1/2 z-[100] w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-[#2bb673] text-white rounded-full shadow-xl hover:bg-[#01a79d] transition-all active:scale-90 disabled:opacity-30 cursor-pointer">
+          <button className="custom-prev-btn absolute left-0 md:left-2 lg:left-4 top-1/2 -translate-y-1/2 z-[10] w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-[#2bb673] text-white rounded-full shadow-xl hover:bg-[#01a79d] transition-all active:scale-90 disabled:opacity-30 cursor-pointer">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={3} stroke="currentColor" className="w-5 h-5 md:w-6 md:h-6">
               <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
             </svg>
           </button>
 
-          <button className="custom-next-btn absolute right-0 md:right-2 lg:right-4 top-1/2 -translate-y-1/2 z-[100] w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-[#2bb673] text-white rounded-full shadow-xl hover:bg-[#01a79d] transition-all active:scale-90 disabled:opacity-30 cursor-pointer">
+          <button className="custom-next-btn absolute right-0 md:right-2 lg:right-4 top-1/2 -translate-y-1/2 z-[10] w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-[#2bb673] text-white rounded-full shadow-xl hover:bg-[#01a79d] transition-all active:scale-90 disabled:opacity-30 cursor-pointer">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={3} stroke="currentColor" className="w-5 h-5 md:w-6 md:h-6">
               <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
             </svg>
